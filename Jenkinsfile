@@ -2,10 +2,10 @@ pipeline {
     agent any
 
     stages {
-        stage('Clone Code') {
+        stage('Clone Code for jenkins pipeline') {
             steps {
                 git branch: 'master',
-                    url: 'https://github.com/chauhanguarav192/jenkins-test.git'
+                    url: 'https://github.com/chauhangaurav192/jenkins-test.git'
             }
         }
     }
